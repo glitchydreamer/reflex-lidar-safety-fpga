@@ -1,0 +1,25 @@
+# Vivado
+*.jou
+*.log
+*.str
+.Xil/
+*.cache/
+*.hw/
+*.runs/
+*.sim/
+*.ip_user_files/
+xsim.dir/
+*.wdb
+*.pb
+webtalk*
+# Quartus
+db/
+incremental_db/
+output_files/
+*.qws
+# Verilator / Python
+obj_dir/
+__pycache__/
+*.pyc
+# keep captures small; large ones stay local
+captures/*.large.bin
